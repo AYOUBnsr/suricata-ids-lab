@@ -1,0 +1,4 @@
+11/10/2026-19:21:50.091864  [**] [1:1000002:1] CUSTOM PowerShell request to suspicious domain vericheckusgo.com [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 10.11.10.147:51484 -> 96.62.224.200:80
+11/10/2026-19:22:07.908587  [**] [1:1000001:1] CUSTOM Cleartext HTTP POST on port 443 - possible C2 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 10.11.10.147:51487 -> 93.152.209.36:443
+11/10/2026-20:22:16.443220  [**] [1:1000001:1] CUSTOM Cleartext HTTP POST on port 443 - possible C2 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 10.11.10.147:51487 -> 93.152.209.36:443
+11/10/2026-21:22:24.769530  [**] [1:1000001:1] CUSTOM Cleartext HTTP POST on port 443 - possible C2 [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 10.11.10.147:51487 -> 93.152.209.36:443

@@ -1,0 +1,7 @@
+pcap/
+logs/
+logs-custom/
+*.pcap
+*.zip
+*.pdf
+/custom.rules
